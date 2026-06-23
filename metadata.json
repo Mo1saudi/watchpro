@@ -1,0 +1,6 @@
+{
+  "name": "WATCH PRO",
+  "description": "Complete Football CMS, Match Sync & IPTV Dashboard with dynamic matches, advanced news feed curation, subscriptions manager, and custom widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
